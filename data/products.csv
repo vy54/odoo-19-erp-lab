@@ -1,0 +1,5 @@
+id,name,default_code,list_price
+lab_data.product_p001,Chuot USB,P001,150000
+lab_data.product_p002,Ban phim USB,P002,300000
+lab_data.product_kit01,Bo ban phim va chuot,KIT-01,430000
+lab_data.product_sv001,Dich vu lap dat,SV001,100000
